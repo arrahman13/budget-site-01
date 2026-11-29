@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AnggaranKu — Dashboard</title>
+<meta name="description" content="AnggaranKu: situs anggaran rumah tangga Keluarga Santoso — pantau pemasukan, pengeluaran, anggaran kategori, grafik tren, dan tabungan dalam satu tempat.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/dashboard">
+    <span class="brand-mark" aria-hidden="true">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h18M5 10V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4M5 10v10h14V10M9 20v-6h6v6"/></svg>
+    </span>
+    <span class="brand-text"><strong>AnggaranKu</strong><span>Keuangan Keluarga Santoso</span></span>
+  </a>
+  <nav class="nav" aria-label="Navigasi utama">
+    <a href="#/dashboard" data-route="dashboard" class="active">Dashboard</a>
+    <a href="#/transaksi" data-route="transaksi">Transaksi</a>
+    <a href="#/anggaran" data-route="anggaran">Anggaran</a>
+    <a href="#/grafik" data-route="grafik">Grafik</a>
+    <a href="#/tabungan" data-route="tabungan">Tabungan</a>
+    <a href="#/laporan" data-route="laporan">Laporan</a>
+  </nav>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="wrap footer">
+  <p>AnggaranKu — dibuat untuk keluarga yang ingin uangnya jelas larinya. Data tersimpan di peramban Anda dan tidak dikirim ke mana pun.</p>
+  <p class="muted">Contoh data: Keluarga Santoso, November 2026 · Pemasukan Rp8.500.000 · Pengeluaran Rp6.875.000 · Sisa Rp1.625.000</p>
+</footer>
+<div id="modal-root" hidden></div>
+<noscript><p class="wrap">Situs ini butuh JavaScript untuk menghitung anggaran Anda.</p></noscript>
+<script src="data.js"></script>
+<script src="store.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
